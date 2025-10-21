@@ -4,7 +4,9 @@ collections of my dotfiles
 shell:
         - oh-my-zsh's robbyrussel
         - or bash
-                - both with vi mode
+                - zsh with `vi-mode` plugin
+                - bash with `set -o vi` in `.bashrc`
+                - and `alias l='ls -la'` for both
 
 editor:
         - vim (9.1 for the juicy slate colorscheme)
