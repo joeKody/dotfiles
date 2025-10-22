@@ -9,6 +9,6 @@ collections of my dotfiles
   - both with `alias l='ls -la'`
 
 - editor:
-- vim (9.1 for the juicy slate colorscheme)
-  - i want to migrate to neovim but i'm not doing web dev soon.
-  - i'll do when i need plugins
+  - vim (9.1 for the juicy slate colorscheme)
+    - i want to migrate to neovim but i'm not doing web dev soon.
+    - i'll do when i need plugins
