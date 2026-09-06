@@ -58,6 +58,6 @@ endif
 
 " UNDO
 if has('persistent_undo')
-        set undodir=$HOME/.vim/undodir
+        set undodir=$HOME/.cache/vim/undo
         set undofile
 endif

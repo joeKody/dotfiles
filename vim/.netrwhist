@@ -1,0 +1,12 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =8
+let g:netrw_dirhist_8='/home/kajong/.config/GITDOTS/i3'
+let g:netrw_dirhist_7='/home/kajong/.config/dunst'
+let g:netrw_dirhist_6='/home/kajong/.fontconfig'
+let g:netrw_dirhist_5='/home/kajong/.config/autostart'
+let g:netrw_dirhist_4='/tmp/COMPROG/CEDT-comprog_2110104'
+let g:netrw_dirhist_3='/home/kajong/JM/EET/TCC/THE_ENTITY'
+let g:netrw_dirhist_2='/home/kajong/JM/EET/TCC/THE_ENTITY/multi_agent_test_01'
+let g:netrw_dirhist_1='/home/kajong/JM/EDU/DPT/V4_025_imageboard/handlers'
+let g:netrw_dirhist_0='/home/kajong/JM/EDU/DPT/V4_025_imageboard'
+let g:netrw_dirhist_9='/home/kajong/JM/EDU/DPT/V4_025_imageboard/handlers'

@@ -1,14 +1,9 @@
 # my Dotfiles
-collections of my dotfiles
+collections of my dotfiles. a little bit embarassing tbh.   
 
-- shell:
-  - oh-my-zsh's robbyrussel theme
-    - with `vi-mode` plugin
-  - or bash
-    - with `set -o vi` in `.bashrc`
-  - both with `alias l='ls -la'`
-
-- editor:
-  - vim (9.1 for the juicy slate colorscheme)
-    - i want to migrate to neovim but i'm not doing web dev soon.
-    - i'll do when i need plugins
+i like keeping things stock and default.   
+- files
+    * all are in `XDG_CONFIG_HOME`
+    * except `.bashrc` and `.zshrc`
+- directories
+    * all are in `XDG_CONFIG_HOME`
